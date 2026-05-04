@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <!-- Ubah bagian parent menjadi seperti ini -->
+    <style name="Base.Theme.Tugas4" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- ... kode lainnya biarkan saja ... -->
+    </style>
+</resources>
